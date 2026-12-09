@@ -1,51 +1,51 @@
 #EXTM3U
-#EXTINF:-1 group-title="Suomi",Yle TV1
+#EXTINF:-1 tvg-id="Yle TV1" tvg-name="Yle TV1" group-title="Suomi",Yle TV1
 https://yletv.akamaized.net/hls/live/622365/yletv1fin/index.m3u8
-#EXTINF:-1 group-title="Suomi",Yle TV2
+#EXTINF:-1 tvg-id="Yle TV2" tvg-name="Yle TV2" group-title="Suomi",Yle TV2
 https://yletv.akamaized.net/hls/live/622366/yletv2fin/index.m3u8
-#EXTINF:-1 group-title="Suomi",MTV3
+#EXTINF:-1 tvg-id="MTV3" tvg-name="MTV3" group-title="Suomi",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Nelonen
+#EXTINF:-1 tvg-id="Nelonen" tvg-name="Nelonen" group-title="Suomi",Nelonen
 https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Yle Teema Fem
+#EXTINF:-1 tvg-id="Yle Teema Fem" tvg-name="Yle Teema Fem" group-title="Suomi",Yle Teema Fem
 https://yletv.akamaized.net/hls/live/622367/yletvteemafemfin/index.m3u8
-#EXTINF:-1 group-title="Suomi",MTV Sub
+#EXTINF:-1 tvg-id="MTV Sub" tvg-name="MTV Sub" group-title="Suomi",MTV Sub
 https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",TV5 Finland
+#EXTINF:-1 tvg-id="TV5 Finland" tvg-name="TV5 Finland" group-title="Suomi",TV5 Finland
 https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Liv
+#EXTINF:-1 tvg-id="Liv" tvg-name="Liv" group-title="Suomi",Liv
 https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Jim
+#EXTINF:-1 tvg-id="Jim" tvg-name="Jim" group-title="Suomi",Jim
 https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Kutonen
+#EXTINF:-1 tvg-id="Kutonen" tvg-name="Kutonen" group-title="Suomi",Kutonen
 https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",TLC Finland
+#EXTINF:-1 tvg-id="TLC Finland" tvg-name="TLC Finland" group-title="Suomi",TLC Finland
 https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Star Channel Finland
+#EXTINF:-1 tvg-id="Star Channel Finland" tvg-name="Star Channel Finland" group-title="Suomi",Star Channel Finland
 https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",MTV Ava
+#EXTINF:-1 tvg-id="MTV Ava" tvg-name="MTV Ava" group-title="Suomi",MTV Ava
 https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Hero
+#EXTINF:-1 tvg-id="Hero" tvg-name="Hero" group-title="Suomi",Hero
 https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Frii
+#EXTINF:-1 tvg-id="Frii" tvg-name="Frii" group-title="Suomi",Fii
 https://live-fi.tvkaista.net/frii/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Alfa
+#EXTINF:-1 tvg-id="Alfa" tvg-name="Alfa" group-title="Suomi",Alfa
 https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940
-#EXTINF:-1 group-title="Suomi",TapahtumaTV Eveo
+#EXTINF:-1 tvg-id="TapahtumaTV Eveo" tvg-name="TapahtumaTV Eveo" group-title="Suomi",TapahtumaTV Eveo
 https://live-fi.tvkaista.net/tapahtumatv-eveo/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",National Geographic Finland
+#EXTINF:-1 tvg-id="National Geographic Finland" tvg-name="National Geographic Finland" group-title="Suomi",National Geographic Finland
 https://live-fi.tvkaista.net/national-geographic/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",Viaplay TV
+#EXTINF:-1 tvg-id="Viaplay TV" tvg-name="Viaplay TV" group-title="Suomi",Viaplay TV
 https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?src=freetv
-#EXTINF:-1 group-title="Suomi",OnniTV
+#EXTINF:-1 tvg-id="OnniTV" tvg-name="OnniTV" group-title="Suomi",OnniTV
 https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8?organizationId=83459409&suiteItemId=83459780
-#EXTINF:-1 group-title="Suomi",Taivas TV7
+#EXTINF:-1 tvg-id="Taivas TV7" tvg-name="Taivas TV7" group-title="Suomi",Taivas TV7
 https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/playlist.m3u8
-#EXTINF:-1 group-title="Suomi",Himlen TV7
+#EXTINF:-1 tvg-id="Himlen TV7" tvg-name="Himlen TV7" group-title="Suomi",Himlen TV7
 https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
-#EXTINF:-1 group-title="Suomi",MTV Uutiset Live
+#EXTINF:-1 tvg-id="MTV Uutiset Live" tvg-name="MTV Uutiset Live" group-title="Suomi",MTV Uutiset Live
 https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
-#EXTINF:-1 group-title="Suomi",Nopola News
+#EXTINF:-1 tvg-id="Nopola News" tvg-name="Nopola News" group-title="Suomi",Nopola News
 https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
-#EXTINF:-1 group-title="Suomi",När-TV
+#EXTINF:-1 tvg-id="När-TV" tvg-name="När-TV" group-title="Suomi",När-TV
 https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
