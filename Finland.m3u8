@@ -1,51 +1,51 @@
 #EXTM3U
-#EXTINF:-1,Yle TV1
+#EXTINF:-1 tvg-id="Yle TV1" tvg-name="Yle TV1" group-title="Finland",Yle TV1
 https://yletv.akamaized.net/hls/live/622365/yletv1fin/index.m3u8
-#EXTINF:-1,Yle TV2
+#EXTINF:-1 tvg-id="Yle TV2" tvg-name="Yle TV2" group-title="Finland",Yle TV2
 https://yletv.akamaized.net/hls/live/622366/yletv2fin/index.m3u8
-#EXTINF:-1,MTV3
+#EXTINF:-1 tvg-id="MTV3" tvg-name="MTV3" group-title="Finland",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
-#EXTINF:-1,Nelonen
+#EXTINF:-1 tvg-id="Nelonen" tvg-name="Nelonen" group-title="Finland",Nelonen
 https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
-#EXTINF:-1,Yle Teema Fem
+#EXTINF:-1 tvg-id="Yle Teema Fem" tvg-name="Yle Teema Fem" group-title="Finland",Yle Teema Fem
 https://yletv.akamaized.net/hls/live/622367/yletvteemafemfin/index.m3u8
-#EXTINF:-1,MTV Sub
+#EXTINF:-1 tvg-id="MTV Sub" tvg-name="MTV Sub" group-title="Finland",MTV Sub
 https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
-#EXTINF:-1,TV5 Finland
+#EXTINF:-1 tvg-id="TV5 Finland" tvg-name="TV5 Finland" group-title="Finland",TV5 Finland
 https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv
-#EXTINF:-1,Liv
+#EXTINF:-1 tvg-id="Liv" tvg-name="Liv" group-title="Finland",Liv
 https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
-#EXTINF:-1,Jim
+#EXTINF:-1 tvg-id="Jim" tvg-name="Jim" group-title="Finland",Jim
 https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
-#EXTINF:-1,Kutonen
+#EXTINF:-1 tvg-id="Kutonen" tvg-name="Kutonen" group-title="Finland",Kutonen
 https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
-#EXTINF:-1,TLC Finland
+#EXTINF:-1 tvg-id="TLC Finland" tvg-name="TLC Finland" group-title="Finland",TLC Finland
 https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
-#EXTINF:-1,Star Channel Finland
+#EXTINF:-1 tvg-id="Star Channel Finland" tvg-name="Star Channel Finland" group-title="Finland",Star Channel Finland
 https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv
-#EXTINF:-1,MTV Ava
+#EXTINF:-1 tvg-id="MTV Ava" tvg-name="MTV Ava" group-title="Finland",MTV Ava
 https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
-#EXTINF:-1,Hero
+#EXTINF:-1 tvg-id="Hero" tvg-name="Hero" group-title="Finland",Hero
 https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
-#EXTINF:-1,Frii
+#EXTINF:-1 tvg-id="Frii" tvg-name="Frii" group-title="Finland",Frii
 https://live-fi.tvkaista.net/frii/live.m3u8?src=freetv
-#EXTINF:-1,Alfa
+#EXTINF:-1 tvg-id="Alfa" tvg-name="Alfa" group-title="Finland",Alfa
 https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940
-#EXTINF:-1,TapahtumaTV Eveo
+#EXTINF:-1 tvg-id="TapahtumaTV Eveo" tvg-name="TapahtumaTV Eveo" group-title="Finland",TapahtumaTV Eveo
 https://live-fi.tvkaista.net/tapahtumatv-eveo/live.m3u8?src=freetv
-#EXTINF:-1,National Geographic Finland
+#EXTINF:-1 tvg-id="National Geographic Finland" tvg-name="National Geographic Finland" group-title="Finland",National Geographic Finland
 https://live-fi.tvkaista.net/national-geographic/live.m3u8?src=freetv
-#EXTINF:-1,Viaplay TV
+#EXTINF:-1 tvg-id="Viaplay TV" tvg-name="Viaplay TV" group-title="Finland",Viaplay TV
 https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?src=freetv
-#EXTINF:-1,OnniTV
+#EXTINF:-1 tvg-id="OnniTV" tvg-name="OnniTV" group-title="Finland",OnniTV
 https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8?organizationId=83459409&suiteItemId=83459780
-#EXTINF:-1,Taivas TV7
+#EXTINF:-1 tvg-id="Taivas TV7" tvg-name="Taivas TV7" group-title="Finland",Taivas TV7
 https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/playlist.m3u8
-#EXTINF:-1,Himlen TV7
+#EXTINF:-1 tvg-id="Himlen TV7" tvg-name="Himlen TV7" group-title="Finland",Himlen TV7
 https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
-#EXTINF:-1,MTV Uutiset Live
+#EXTINF:-1 tvg-id="MTV Uutiset Live" tvg-name="MTV Uutiset Live" group-title="Finland",MTV Uutiset Live
 https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
-#EXTINF:-1,Nopola News
+#EXTINF:-1 tvg-id="Nopola News" tvg-name="Nopola News" group-title="Finland",Nopola News
 https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
-#EXTINF:-1,När-TV
+#EXTINF:-1 tvg-id="När-TV" tvg-name="När-TV" group-title="Finland",När-TV
 https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
